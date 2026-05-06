@@ -1,0 +1,6 @@
+ID,Seleccion,Nombre,Estado,Repetidas
+ARG-01,Argentina,Escudo,Falta,0
+ARG-10,Argentina,Lionel Messi,Falta,0
+MEX-01,México,Escudo,Falta,0
+USA-01,Estados Unidos,Escudo,Falta,0
+EST-01,Estadios,Estadio Azteca,Falta,0
